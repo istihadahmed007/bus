@@ -1,0 +1,6 @@
+{
+  "name": "Bus Simulator Bangladesh",
+  "description": "A playable 3D browser intercity bus driving simulator set on a sunlit Bangladeshi two-lane highway with Rapier physics, four-wheel suspension, and interactive HUD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
